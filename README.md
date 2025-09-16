@@ -1,2 +1,2 @@
-# singlepricecard.github.io
+# frontendmentor.github.io
 Single Price Card Challenge - frontendmentor.io
